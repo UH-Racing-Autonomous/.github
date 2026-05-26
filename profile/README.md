@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/Formula%20Student-AI-d62828?style=for-the-badge&labelColor=000000" alt="FS-AI" />
-<img src="https://img.shields.io/badge/University%20of-Hertfordshire-fcbf49?style=for-the-badge&labelColor=000000" alt="University of Hertfordshire" />
-
-# UH Racing Autonomous
+<img src="./assets/banner.jpeg" alt="UH Racing Autonomous" width="100%" />
 
 ### *Driving the future of autonomous motorsport at the University of Hertfordshire.*
+
+<img src="https://img.shields.io/badge/Formula%20Student-AI-00B8E6?style=for-the-badge&labelColor=000000" alt="FS-AI" />
+<img src="https://img.shields.io/badge/University%20of-Hertfordshire-FFFFFF?style=for-the-badge&labelColor=000000" alt="University of Hertfordshire" />
 
 [Instagram](https://www.instagram.com/uhracingautonomous) · [LinkedIn](https://www.linkedin.com/company/uh-racing-autonomous/) · [Contact](#get-in-touch)
 
@@ -57,6 +57,8 @@ We rely on the support of sponsors to put our car on the track. If your organisa
 ---
 
 <div align="center">
+
+<img src="./assets/logo.jpeg" alt="UHRA" width="64" height="64" />
 
 **University of Hertfordshire** · **Formula Student AI**
 
